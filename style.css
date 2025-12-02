@@ -1,0 +1,57 @@
+body {
+            font-family: Arial, sans-serif;
+            background: #7e4141;
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .form {
+            background: white;
+            padding: 25px 30px;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, text {
+            width: 100%;
+            padding: 8px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .radio{
+            margin-bottom: 15px;
+        }
+
+        .radio label {
+            margin-right: 15px;
+            font-weight: normal;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #6a92bd;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #011223;
+        }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+<div class="form">
+    <h2>Student Registration</h2>
+
+    <form onsubmit="validateForm">
+        <label>Full Name:</label>
+        <input type="text" name="name"  id="name" placeholder="Enter your name"><br></br>
+        <label>Age:</label>
+        <input type="number" name="age"id="number" placeholder="Enter your age"> <br>
+        <label>Email:</label>
+        <input type="email" name="email" id="mail"placeholder="Enter your email" ><br>
+        <label>Gender:</label>
+        <div class="radio">
+            <label><input type="radio" name="gender" value="male" id="male"> Male</label>
+            <label><input type="radio" name="gender" value="female" id="female"> Female</label><br>
+        </div>
+        <label>Choose Your School:</label>
+        <select name="school" id="school">
+            <option value="" disabled selected>Choose your university</option>
+            <option value="ISAAM">ISAAM</option>
+            <option value="ISCAE">ISCAE</option>
+            <option value="ESC">ESC</option>
+            <option value="ESEN">ESEN</option>
+            <option value="FLAH">FLAH</option><br>
+        </select>
+        <label>Level:</label>
+        <div class="radio">
+            <label><input type="radio" name="level" value="1er" id="l1"> 1er</label>
+            <label><input type="radio" name="level" value="2eme" id="l2"> 2ème</label>
+            <label><input type="radio" name="level" value="3eme" id="l3"> 3ème</label>
+        </div><br>
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
